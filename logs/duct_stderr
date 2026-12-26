@@ -1,0 +1,45 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:50:24,082 [    INFO] Validating 13 files
+2026-12-26 13:50:33,257 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:50:33,294 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:50:33,474 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:50:33,487 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:50:33,854 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:50:34,085 [    INFO] [1/13] sub-BH560/sub-BH560_ses-20240621T184200_ecephys.nwb: 1 issue
+2026-12-26 13:50:34,086 [    INFO] [2/13] sub-BH560/sub-BH560_ses-20240621T182500_ecephys.nwb: 1 issue
+2026-12-26 13:50:34,212 [    INFO] [3/13] sub-BH589/sub-BH589_ses-20240919T202300_ecephys.nwb: 1 issue
+2026-12-26 13:50:34,225 [    INFO] [4/13] sub-BH589/sub-BH589_ses-20240827T162700_ecephys.nwb: 1 issue
+2026-12-26 13:50:34,233 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:50:34,317 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:50:34,363 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:50:34,618 [    INFO] [5/13] sub-BH589/sub-BH589_ses-20240827T203000_ecephys.nwb: 1 issue
+2026-12-26 13:50:34,835 [    INFO] [6/13] sub-BH589/sub-BH589_ses-20240827T184800_ecephys.nwb: 1 issue
+2026-12-26 13:50:34,981 [    INFO] [7/13] sub-BH589/sub-BH589_ses-20240827T160400_obj-1057uzf_ecephys.nwb: 1 issue
+2026-12-26 13:50:35,072 [    INFO] [8/13] sub-BH589/sub-BH589_ses-20240827T160400_obj-1atot55_ecephys.nwb: 1 issue
+2026-12-26 13:50:35,926 [    INFO] [9/13] sub-BH589/sub-BH589_ses-20240827T200800_ecephys.nwb: 1 issue
+2026-12-26 13:50:36,116 [    INFO] [10/13] sub-BH589/sub-BH589_ses-20240827T182600_ecephys.nwb: 1 issue
+2026-12-26 13:50:36,204 [    INFO] [11/13] sub-BH589/sub-BH589_ses-20240827T171800_ecephys.nwb: 1 issue
+2026-12-26 13:50:36,270 [    INFO] [12/13] sub-BH589/sub-BH589_ses-20240827T180300_ecephys.nwb: 1 issue
+2026-12-26 13:50:36,413 [    INFO] [13/13] sub-BH589/sub-BH589_ses-20240827T165500_ecephys.nwb: 1 issue
+2026-12-26 13:50:37,712 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 26
+By severity:
+  WARNING: 13
+  INFO: 13
+By validator:
+  dandi: 13
+  nwbinspector: 13
+By standard:
+  DANDI-LAYOUT: 13
+  N/A: 13
+2026-12-26 13:50:37,712 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.50.22Z-4344.log
+2026-12-26 13:50:38,492 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.50.38Z-9012.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
